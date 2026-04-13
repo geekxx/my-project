@@ -1,0 +1,16 @@
+node_modules
+post-log.json
+pre-log.json
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+.DS_Store
+CLAUDE.md
